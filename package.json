@@ -7,7 +7,7 @@
     "dependencies": {},
     "devDependencies": {
         "autoprefixer": "7.1.6",
-        "glob": "7.1.2",
+        "glob": "14.0.6",
         "grunt": "1.0.1",
         "grunt-browser-sync": "2.2.0",
         "grunt-composer": "0.4.5",
